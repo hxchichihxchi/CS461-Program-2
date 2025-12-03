@@ -1,0 +1,25 @@
+OPTIMIZED ACTIVITY SCHEDULE
+
+Final Fitness Score: 13.70
+================================================================================
+Activity   | Room            | Time       | Facilitator
+--------------------------------------------------------------------------------
+SLA101A    | Loft 310        | 2 PM       | Banks     
+SLA101B    | Loft 310        | 11 AM      | Lock      
+SLA191A    | Loft 206        | 12 PM      | Lock      
+SLA191B    | Loft 206        | 1 PM       | Banks     
+SLA201     | Roman 216       | 10 AM      | Singer    
+SLA291     | Loft 206        | 10 AM      | Lock      
+SLA303     | Slater 003      | 12 PM      | Banks     
+SLA304     | Beach 301       | 11 AM      | Singer    
+SLA394     | Beach 201       | 1 PM       | Singer    
+SLA449     | Roman 201       | 12 PM      | Tyler     
+SLA451     | James 325       | 12 PM      | Singer    
+
+================================================================================
+CONSTRAINT VIOLATIONS:
+--------------------------------------------------------------------------------
+Room Conflicts: 0
+Facilitator Overload: 0
+Room Size Violations: 0
+Special Rule Violations: 0
